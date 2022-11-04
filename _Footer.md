@@ -30,3 +30,7 @@ Oracle- Cloud Infrastructure Foundations
 -Cloud Security Engineer
 -Linux System Administrator 
 -Software Engineer
+
+**Profile**
+www.linkedin.com/in/brittany-vick
+
