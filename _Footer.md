@@ -14,8 +14,8 @@ Bachelor of Arts in Fine Arts and Business- Bryn Athyn College- Bryn Athyn, Penn
 
 **Professional Certificates**
 
-IBM- DevOps and Software Engineering 
-University of Maryland Global Campus- Software Engineering Boot Camp
+-IBM- DevOps and Software Engineering 
+-University of Maryland Global Campus- Software Engineering Boot Camp
 
 **Industry Certifications**
 
