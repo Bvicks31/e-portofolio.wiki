@@ -21,3 +21,12 @@ University of Maryland Global Campus- Software Engineering Boot Camp
 
 COMPTIA- Security+
 Oracle- Cloud Infrastructure Foundations
+
+
+**Future Career Options**
+
+-SOC Anaylst
+-Cyber Security Engineer
+-Cloud Security Engineer
+-Linux System Administrator 
+-Software Engineer
